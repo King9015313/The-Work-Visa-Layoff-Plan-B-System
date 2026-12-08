@@ -3,10 +3,10 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
- base: './',
 export default defineConfig(() => {
   return {
-    plugins: [
+     base: './',
+     plugins: [
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
